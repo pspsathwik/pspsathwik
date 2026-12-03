@@ -1,14 +1,14 @@
 ### Hi there👋
 
-### I'm Pasupula Sai Pavan Sathwik
+### I'm Pasupula Sathwik
 
-- 🔭 I’m working as Cloud Data Engineer
+- 🔭 I’m working as Data AI Engineer
 
 - 🌱 Done some pretty projects on Data Science
 
 - 👯 I’m looking for collaboration on Cloud projects
 
-- LinkedIn : https://www.linkedin.com/in/pasupula-sai-pavan-sathwik-7b36a6196?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
+- LinkedIn : https://www.linkedin.com/in/pasupula-sathwik-7b36a6196/
 
 - Qwik Labs Google : https://www.cloudskillsboost.google/public_profiles/bcefb52a-5307-4840-a29e-22606979579c
 
@@ -18,6 +18,6 @@
 
 - 😄 Pronouns: Him / His
 
-![](https://komarev.com/ghpvc/?username=pspsathwik)
+https://komarev.com/ghpvc/?username=pspsathwik
 
 
