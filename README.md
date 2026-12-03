@@ -16,8 +16,5 @@
 
 - 📫 How to reach me: - pspsathwik@gmail.com
 
-- 😄 Pronouns: Him / His
-
-https://komarev.com/ghpvc/?username=pspsathwik
 
 
